@@ -46,7 +46,15 @@ That's it. You did it. You made a program run on a piece of hardware.
 
 Now, we need to learn about what other hardware we can use, and we need to learn a bit more python along the way. 
 
-We are going to do these things together by having you build on a simple program [step by step](StepByStep). I suggest you start there and work your way through. If you just want to see some basic code using the hardware, then check out the examples [here](https://learn.adafruit.com/circuitpython-made-easy-on-circuit-playground-express/circuit-playground-express-library)
+We are going to do these things together by having you build on a simple program [step by step](StepByStep). I suggest you start there and work your way through. 
+
+If you just want to see some basic code using the hardware, then check out the examples [here](https://learn.adafruit.com/circuitpython-made-easy-on-circuit-playground-express/circuit-playground-express-library)
+
+You could jump into learning more about the [hardware](https://learn.adafruit.com/circuitpython-essentials/circuitpython-essentials)
+
+Just want the [documentation](https://docs.circuitpython.org/en/latest/README.html) for circuit python?
+
+Want to dig into ready to run example code? Look at the library folder you downloaded. Inside each library is example code that you can copy over to your Circuit Playground device.
 
 
 
