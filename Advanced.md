@@ -14,7 +14,12 @@ Ok, there are no solutions on this page. You now know the basic building blocks,
 * Measure the temperature. Hold your finger on the temp sensor to see the changes.
   * Print the current temperature to the console.
   * Show the temperature by changing the colors of the pixels.
-    * You can show set temperature ranges, or a continuous change of colors
+    * You can show set temperature ranges, or a continuous change of colors.
+  * Create a round thermometer showing cold to hot by number of pixels shown. 
+* Measure the light level. Cover the sensor with your hand to see the changes.
+  * Print the current level to the console.
+  * Play a tone based on the light level
+  * Show less pixels on if the light is low, more if it is bright
 * Use the accelerometer. 
   * Change the tone played depending on the angle of the board left to right.
   * Change the pixel displayed based on the angle of the board in both left to right and forward and back.
@@ -25,3 +30,6 @@ Ok, there are no solutions on this page. You now know the basic building blocks,
 * Control a servo connected to the device
   * have it turn forward with button_a, and backward with button_b
   * have it move to different positions based on the touch pad pressed
+* Create the game of Simon. 
+  * The board will show random lights, the user will then need to touch the right touch pads to continue
+  * Can you make the game get harder by increasing the speed or number of lights shown?
