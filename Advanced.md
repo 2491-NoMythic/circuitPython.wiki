@@ -6,4 +6,22 @@ Ok, there are no solutions on this page. You now know the basic building blocks,
 
 * Play 2 different tones when pressing the two different buttons.
   * Did you play a tone for a specific time? Or turn it off when you let go of the button?
-* Play a different 
+  * Did you create a function that played the tone? Did you need to?
+* Play a different tone for every one of the touch pads.
+* Store several notes in an list, and use a loop to play all of them.
+  * If you need some help with a list of playing a song, you can try [here](https://learn.adafruit.com/basic-datastructures-in-circuitpython/overview) However, the examples of playing notes are not the same on the Circuit Playground Express. You will also have to look up how to play a tone.
+* Listen for a noise, and play a tone or turn on a pixel if the noise is too loud.
+* Measure the temperature. Hold your finger on the temp sensor to see the changes.
+  * Print the current temperature to the console.
+  * Show the temperature by changing the colors of the pixels.
+    * You can show set temperature ranges, or a continuous change of colors
+* Use the accelerometer. 
+  * Change the tone played depending on the angle of the board left to right.
+  * Change the pixel displayed based on the angle of the board in both left to right and forward and back.
+* Use the neopixel library to control an external set of neopixels
+  * Set the color for the whole string
+  * Change the color for each pixel
+  * Create a 'moving' animation
+* Control a servo connected to the device
+  * have it turn forward with button_a, and backward with button_b
+  * have it move to different positions based on the touch pad pressed
