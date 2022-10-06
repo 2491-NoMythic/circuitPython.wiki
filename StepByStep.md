@@ -198,3 +198,97 @@ Now try a couple more things like before, but use loops:
 * change to set pixels 5 to 9 instead of 0 to 4.
 * do left side with button_a, and right side with button_b
 
+## Repeatable section of code - functions
+
+When we first started talking about variables, we talked about a math function to calculate y. `y = 2x + 3` We make functions in programming like that too. They don't need to solve math problems, but they can. Lets write that math problem as a python function:
+
+```
+def calcY(x):
+    y = x * 2 + 3
+    return y
+```
+
+We can now call this function in python code. We will use a function that comes with python called `print` that will print to the console. Check with a mentor if you need help to display your console.
+
+```
+def calcY(x):
+    y = x * 2 + 3
+    return y
+
+x = 1
+y = calc(x)
+print(y)
+
+print(calcY(3))
+```
+
+That code defined our function, then showed two ways of printing to the console the output of the function. Do you get what you thought?
+
+Ok, you are bored. I get that. Lets get back to pixels. Functions don't need to take parameters, and they don't need to return a value. You could write a function like this too:
+
+```
+def showPixelOne():
+    cp.pixels[1] = (100, 0, 0)
+    return
+```
+
+Now when ever we want to set pixel 1 to red 100,0,0 we can call this. But... lets step it up a notch. The last pixel program we wrote used 2 different loops to turn the pixels on or off. Can you re-write that program (we all that refactoring) to use 2 different functions? One that turns on all the pixels, and one that turns off all the pixels?
+
+This is one way it might look:
+
+```
+from adafruit_circuitplayground import cp
+
+def turnPixelsOn():
+    for index in range(0, 10):
+        cp.pixels[index] = (100, 0, 0)
+    return
+
+def turnPixelsOff():
+    for index in range(0, 10):
+        cp.pixels[index] = (0, 0, 0)
+    return
+
+while True:
+    if cp.button_a:
+        turnPixelsOn()
+    else:
+        turnPixelsOff()
+```
+
+Lets look at this a bit. Is this code any better? There are actually more lines of code, so it might seem to be not a good idea to do this, but there are benefits. If you were to ignore the functions and jump to the `while true:` part of the code, could you understand what it did? You could because the function names were created to explain what they did. If they were just called doStuff(), or pixels() or on(), the names don't tell you enough. In a longer program that is important.
+
+## Flexible functions
+
+Take a look at the functions we wrote. We wrote 2 of them. It was a good start, but could we only write one? What would we need to pass as parameters? Would the function get too complicated? Can you thing of a few different ways it could be done to turn pixels on and off?
+
+I have a few ideas:
+* Pass a boolean to the function to mean on and off
+* Pass a number for the first "red" color. You could then pick any red, or 0 for off.
+* Pass the entire color! Mind blown. Remember I said a variable could be more than just a number? Lets try that!
+
+```
+from adafruit_circuitplayground import cp
+
+def turnAllPixelsToColor(color):
+    for index in range(0, 10):
+        cp.pixels[index] = color
+    return
+
+red = (100, 0, 0)
+off = (0, 0, 0)
+
+while True:
+    if cp.button_a:
+        turnAllPixelsToColor(red)
+    else:
+        turnAllPixelsToColor(off)
+```
+
+Was your solution similar? Does the function need to be more flexible? Could we pass in the start and number of pixels to use in the loop? Of course you can. Should you? Ask your self if you need to now. If the goal was to turn all the pixels off and on, then don't make the function more complicated than it needs to be. Don't be afraid to refactor when what the code needs to do changes.
+
+Now try an write the code and functions to use two buttons. 
+* Turn all of the pixels on when button_a is pressed, but only off when button_b is pressed
+* Set the left to red when button_a is pressed, and right to green when button_b is pressed
+
+How did you make the changes? How many functions did you use? Did you need to refactor the functions at all?
