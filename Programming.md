@@ -38,10 +38,15 @@ Lets look at each line of our first program.
 * The `while True:` is part of standard python. This sets up a never ending loop. "While the condition is still true, keep repeating the code after the colon" True and False are called booleans, and can represent on/off or positive/negative or yes/no.
 * The next line has spaces, or a tab. This is important in python. This is how blocks of code are defined. In our case, this is the block that will keep repeating forever. We just have one line here. It uses the **cp** library to access the red led on the board. Setting it to True will turn it on. Setting to False would turn it off.
 
+Now save that code to the code.py file on the device.
+
 That's it. You did it. You made a program run on a piece of hardware.
 
 ## Next steps
 
+Now, we need to learn about what other hardware we can use, and we need to learn a bit more python along the way. 
+
+We are going to do these things together by having you build on a simple program [step by step](StepByStep). I suggest you start there and work your way through. If you just want to see some basic code using the hardware, then check out the examples [here](https://learn.adafruit.com/circuitpython-made-easy-on-circuit-playground-express/circuit-playground-express-library)
 
 
 
