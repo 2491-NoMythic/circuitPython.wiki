@@ -2,8 +2,8 @@ Welcome to the CircuitPython wiki!
 
 We will be using CircuitPython, and the Circuit Playground Express from Adafruit to learn the basics of programming.
 
-Adafruit device:
+For more information on the hardware device, see the hardware link on the right.
 
-Programming:
+For more information on programming in Circuit Playground, see the programming link on the right.
 
-This is the intro to the device here: [Circuit Playground Hardware Intro](https://learn.adafruit.com/adafruit-circuit-playground-express) It is not that important you read through this entire thing. In this document you can learn more about the hardware and l
+![](https://cdn-learn.adafruit.com/assets/assets/000/047/156/original/circuit_playground_Adafruit_Circuit_Playground_Express_Pinout.png?1507829017)
