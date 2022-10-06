@@ -292,3 +292,8 @@ Now try an write the code and functions to use two buttons.
 * Set the left to red when button_a is pressed, and right to green when button_b is pressed
 
 How did you make the changes? How many functions did you use? Did you need to refactor the functions at all?
+
+## Tada!
+
+Guess what? You are now a programmer. Most of what we do as programmers we have just discussed. We created functions, we call them, we do a bit of math, we do loops, we call functions in other libraries. Is there more to learn? Of course. Check out the [advanced](Advanced) page.
+
